@@ -114,6 +114,13 @@ if(TRACY_TIMER_FALLBACK)
   target_compile_definitions(TracyClient PRIVATE TRACY_TIMER_FALLBACK=1)
 endif()
 
+install(TARGETS TracyClient
+  ARCHIVE DESTINATION lib
+  LIBRARY DESTINATION lib
+  RUNTIME DESTINATION bin
+)
+
+
 #
 # tswow
 #
